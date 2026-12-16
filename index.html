@@ -4,7 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Cannibal Corpse — desde 1988, uma das instituições mais representativas da história do death metal. Player com as faixas dos 16 álbuns de estúdio, discografia completa, formação, vídeos oficiais, shows e galeria.">
+<meta name="description" content="Cannibal Corpse — desde 1988, uma das instituições mais representativas da história do death metal. Player com 187 faixas dos 16 álbuns de estúdio, demo, EPs, álbuns e vídeo ao vivo, formação, 13 videoclipes oficiais, shows e galeria.">
+<meta name="theme-color" content="#070707">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://metalsite.github.io/cannibal-corpse/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cannibal Corpse — página de fã">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Cannibal Corpse — Death Metal desde 1988">
+<meta property="og:description" content="16 álbuns de estúdio, 187 faixas no player, demo, EPs, álbuns ao vivo, formação, videoclipes oficiais e a turnê Europa 2027.">
+<meta property="og:url" content="https://metalsite.github.io/cannibal-corpse/">
+<meta property="og:image" content="https://metalsite.github.io/cannibal-corpse/assets/band-promo.jpg">
+<meta property="og:image:alt" content="Formação atual do Cannibal Corpse em foto promocional">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cannibal Corpse — Death Metal desde 1988">
+<meta name="twitter:description" content="Discografia completa com player, EPs, ao vivo e vídeo, formação, clipes oficiais e shows.">
+<meta name="twitter:image" content="https://metalsite.github.io/cannibal-corpse/assets/band-promo.jpg">
+<link rel="preload" as="image" href="assets/hero.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MusicGroup","name":"Cannibal Corpse","genre":"Death metal","foundingDate":"1988","foundingLocation":{"@type":"Place","name":"Buffalo, NY, EUA"},"url":"https://metalsite.github.io/cannibal-corpse/","sameAs":["http://www.cannibalcorpse.net/","https://www.instagram.com/cannibalcorpseofficial","https://www.facebook.com/cannibalcorpse","https://open.spotify.com/artist/0yLwGBQiBqhXOvmTfH2A7n","https://www.youtube.com/user/cannibalcorpse"]}
+</script>
 <link rel="icon" href="assets/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="512x512" href="assets/favicon-512.png">
@@ -17,7 +36,7 @@
 :root{
   --bg:#070707; --bg2:#0d0c0c; --panel:#121010; --panel2:#171313;
   --blood:#c1121f; --blood2:#e5383b; --blood-dark:#5c0a10;
-  --bone:#e8e0d0; --muted:#a79c8d; --faint:#6f665b;
+  --bone:#e8e0d0; --muted:#b3a893; --faint:#9a8f80;
   --line:#2a2320; --line2:#3d2f2a;
   --display:"Oswald",sans-serif; --body:"Archivo",sans-serif;
 }
@@ -29,8 +48,12 @@ body{margin:0;background:var(--bg);color:var(--bone);font-family:var(--body);fon
 img{max-width:100%;display:block}
 a{color:var(--bone)}
 ::selection{background:var(--blood);color:#fff}
-button{font-family:inherit;cursor:pointer;min-height:2.25rem}
-:focus-visible{outline:2px solid var(--blood2);outline-offset:2px}
+button{font-family:inherit;cursor:pointer;min-height:44px}
+:focus-visible{outline:3px solid var(--blood2);outline-offset:3px;border-radius:2px}
+.skip-link{position:fixed;left:1rem;top:-4rem;z-index:400;background:var(--blood);color:#fff;padding:.8rem 1.2rem;font-family:var(--display);text-transform:uppercase;letter-spacing:.12em;text-decoration:none;transition:top .2s}
+.skip-link:focus{top:1rem}
+nav .links a.active{color:#fff;box-shadow:inset 0 -3px 0 var(--blood)}
+nav .links a{min-height:44px;display:inline-flex;align-items:center}
 
 /* grain overlay */
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.05;
@@ -63,7 +86,7 @@ nav .links a.cta:hover{background:var(--blood2)}
 .player-info span{display:block;color:var(--muted);font-size:.8rem;line-height:1.3;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .player-info .player-status{color:var(--blood2)}
-.p-btn{flex:none;width:2.6rem;height:2.6rem;border-radius:50%;border:1px solid var(--line2);
+.p-btn{flex:none;width:2.6rem;height:2.6rem;min-width:44px;min-height:44px;border-radius:50%;border:1px solid var(--line2);
   background:rgba(232,224,208,.06);color:var(--bone);font-size:.95rem;display:grid;place-items:center;transition:all .2s}
 .p-btn:hover{border-color:var(--blood);color:#fff}
 .p-main{width:3.15rem;height:3.15rem;background:var(--blood);border-color:var(--blood);color:#fff;
@@ -217,7 +240,7 @@ figure{margin:0}
 .tl-row .t-title .bonus{font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:.66rem;
   color:var(--blood2);border:1px solid var(--blood-dark);padding:.12rem .45rem;margin-left:.55rem;vertical-align:.12em;white-space:nowrap}
 .tl-row .t-dur{font-family:var(--display);color:var(--muted);font-size:.86rem}
-.t-play{flex:none;width:2.75rem;height:2.75rem;border-radius:50%;border:0;background:var(--blood);color:#fff;
+.t-play{flex:none;width:2.75rem;height:2.75rem;min-width:44px;min-height:44px;border-radius:50%;border:0;background:var(--blood);color:#fff;
   font-size:.95rem;display:grid;place-items:center;box-shadow:0 5px 18px rgba(193,18,31,.42);transition:background .2s,transform .2s}
 .t-play:hover{background:var(--blood2);transform:scale(1.07)}
 .t-play .ic-pause{display:none}
@@ -228,7 +251,7 @@ figure{margin:0}
 .tl-row.playing .t-play .ic-pause{display:block}
 .tl-row .eq{margin-left:.2rem}
 .tl-row.playing .eq{display:flex}
-@media(max-width:560px){.tl-head img{width:6.2rem;height:6.2rem}.tl-row{gap:.7rem}.tl-row .num{min-width:1.4rem}.t-play{width:2.75rem;height:2.75rem}}
+@media(max-width:560px){.tl-head img{width:6.2rem;height:6.2rem}.tl-row{gap:.7rem}.tl-row .num{min-width:1.4rem}}
 
 /* ---------- formação ---------- */
 .members{display:grid;grid-template-columns:repeat(5,1fr);gap:.95rem}
@@ -312,9 +335,65 @@ figure{margin:0}
 .lightbox{max-width:min(900px,96vw)}
 .lightbox img{width:100%;max-height:84vh;object-fit:contain;background:#000}
 .lightbox figcaption{padding:.9rem 1.2rem;color:var(--muted);font-size:.9rem;background:var(--panel2)}
+
+/* ---------- ajustes equipe 10 DEVs ---------- */
+.player.loading .p-main{animation:pulseLoad 1s ease-in-out infinite}
+@keyframes pulseLoad{0%,100%{box-shadow:0 6px 24px rgba(193,18,31,.5)}50%{box-shadow:0 6px 34px rgba(229,56,59,.95)}}
+@media(prefers-reduced-motion:reduce){.player.loading .p-main{animation:none}}
+.player-spinner{display:none;width:1.05rem;height:1.05rem;flex:none;border:3px solid rgba(232,224,208,.25);border-top-color:var(--blood2);border-radius:50%;animation:spin .8s linear infinite}
+.player.loading .player-spinner{display:block}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.player-spinner{animation-duration:2.4s}}
+.tl-note{margin-top:.85rem;padding:.8rem 1rem;background:rgba(193,18,31,.1);border:1px solid var(--blood-dark);color:#ddd3c2;font-size:.94rem;max-width:44rem}
+.tl-note b{font-family:var(--display);text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;color:var(--blood2);display:block;margin-bottom:.25rem}
+.extras{margin-top:3rem}
+.extras h3.extras-title{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.35rem,3.2vw,1.9rem);margin:0 0 .5rem;line-height:1.05}
+.extras>p{color:var(--muted);max-width:44rem;margin:0 0 1.6rem}
+.extras-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media(max-width:820px){.extras-grid{grid-template-columns:1fr}}
+.extra-card{background:var(--panel);border:1px solid var(--line);padding:1.25rem 1.3rem}
+.extra-card:hover{border-color:var(--blood-dark)}
+.extra-card .kind{font-family:var(--display);text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;color:var(--blood2);font-weight:700}
+.extra-card h4{font-family:var(--display);text-transform:uppercase;font-size:1.25rem;margin:.35rem 0 .5rem;line-height:1.15}
+.extra-card h4 span{color:var(--muted);font-size:1rem}
+.extra-card p{color:var(--muted);font-size:.93rem;margin:0 0 .8rem}
+.extra-card details{border-top:1px solid var(--line);padding-top:.4rem}
+.extra-card summary{cursor:pointer;font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--bone);padding:.65rem 0;min-height:44px;display:flex;align-items:center}
+.extra-card summary:hover{color:#fff}
+.extra-card ol{margin:.2rem 0 .6rem;padding-left:1.6rem;color:var(--muted);font-size:.92rem}
+.extra-card ol li{padding:.18rem 0}
+.filters button{min-height:44px}
+.show a{min-height:44px;display:inline-flex;align-items:center}
+footer ul a{min-height:44px;display:inline-flex;align-items:center}
+.lightbox{border:1px solid var(--blood-dark);background:var(--panel);padding:0;color:var(--bone)}
+.lightbox::backdrop{background:rgba(0,0,0,.88)}
+.modal-close{position:absolute;top:.6rem;right:.6rem;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid var(--line2);background:rgba(7,7,7,.85);color:#fff;font-size:1rem}
+.modal-close:hover{background:var(--blood)}
+.revert-box{margin-top:2rem;border:1px dashed var(--line2);padding:1.1rem 1.3rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap;max-width:1160px;margin-inline:auto}
+.revert-box p{margin:0;flex:1;min-width:min(18rem,100%)}
+.revert-box a{font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;color:#fff;background:transparent;border:1px solid var(--blood);padding:.8rem 1.2rem;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.revert-box a:hover{background:var(--blood)}
+/* telas grandes / ultrawide: respiro sem aumentar a proporção */
+@media(min-width:1440px){
+  section{max-width:1240px;padding-inline:3rem}
+  .foot-grid,.foot-base,.revert-box{max-width:1240px}
+  .sec-head p,.sobre-grid p{max-width:46rem}
+  .disco-grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+}
+@media(min-width:1920px){
+  section{max-width:1320px}
+  .foot-grid,.foot-base,.revert-box{max-width:1320px}
+  .hero{padding-inline:6vw}
+}
+@media(max-width:380px){
+  .hero-stats{gap:1rem}
+  .btn{padding:.85rem 1.1rem;font-size:.8rem}
+  .player-cover{display:none}
+}
 </style>
 </head>
 <body>
+<a class="skip-link" href="#sobre">Pular para o conteúdo</a>
 <style>
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line2);background:#050505;padding:2.6rem clamp(1rem,5vw,3.5rem) 2rem}
@@ -333,7 +412,7 @@ footer ul a:hover{color:var(--blood2)}
 
 <div class="topbar">
 <nav aria-label="Navegação principal">
-  <a class="brand" href="#topo" aria-label="Cannibal Corpse — voltar ao topo"><img src="assets/logo.png" alt="Cannibal Corpse"></a>
+  <a class="brand" href="#topo" aria-label="Cannibal Corpse — voltar ao topo"><img src="assets/logo.png" alt="Cannibal Corpse" width="1280" height="777"></a>
   <div class="links">
     <a href="#sobre">A banda</a>
     <a href="#discografia">Discografia</a>
@@ -345,12 +424,12 @@ footer ul a:hover{color:var(--blood2)}
   </div>
 </nav>
 <div class="player" id="player" aria-label="Player de música">
-  <img class="player-cover" id="playerCover" src="assets/album-tomb.jpg" alt="">
+  <img class="player-cover" id="playerCover" src="assets/album-tomb.jpg" alt="Capa do álbum Tomb of the Mutilated" width="512" height="512">
   <div class="player-info">
     <b id="playerTitle">Hammer Smashed Face</b>
     <span id="playerAlbum">Tomb of the Mutilated · 1992</span>
   </div>
-  <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="player-spinner" aria-hidden="true"></span>
   <button class="p-btn" id="prevBtn" type="button" aria-label="Faixa anterior">⏮</button>
   <button class="p-btn p-main" id="playBtn" type="button" aria-label="Tocar ou pausar">
     <span class="ic-play">▶</span><span class="ic-pause">❚❚</span>
@@ -364,14 +443,14 @@ footer ul a:hover{color:var(--blood2)}
   <label class="player-vol" aria-label="Volume">🔊
     <input type="range" id="volume" min="0" max="100" value="90" aria-label="Volume">
   </label>
-  <audio id="audio" preload="metadata"></audio>
+  <audio id="audio" preload="metadata"></audio><span class="sr-only" id="playerLive" aria-live="polite"></span>
 </div>
 </div>
 
 <header class="hero" id="topo">
   <div class="hero-bg" aria-hidden="true"></div>
   <p class="kicker">Buffalo, NY · 1988 — <b>Death metal</b></p>
-  <h1><span class="sr-only">Cannibal Corpse</span><img class="hero-logo" src="assets/logo.png" alt="" aria-hidden="true"></h1>
+  <h1><span class="sr-only">Cannibal Corpse</span><img class="hero-logo" src="assets/logo.png" alt="" aria-hidden="true" width="1280" height="777" fetchpriority="high"></h1>
   <p class="tag">Não é apenas uma banda. É <strong>uma das instituições mais representativas da história do death metal</strong> — quase quatro décadas de brutalidade sem concessões.</p>
   <div class="btn-row">
     <a class="btn btn-blood" href="#discografia">Explorar a discografia</a>
@@ -380,7 +459,7 @@ footer ul a:hover{color:var(--blood2)}
   <div class="hero-stats">
     <div><b>1988</b><span>Ano de formação</span></div>
     <div><b>16</b><span>Álbuns de estúdio</span></div>
-    <div><b>2</b><span>Álbuns ao vivo</span></div>
+    <div><b>187</b><span>Faixas no player</span></div><div><b>2</b><span>Álbuns ao vivo</span></div>
     <div><b>Metal Blade</b><span>Gravadora</span></div>
   </div>
 </header>
@@ -409,7 +488,7 @@ footer ul a:hover{color:var(--blood2)}
       </dl>
     </div>
     <figure class="sobre-photo reveal">
-      <img src="assets/band-promo.jpg" alt="Formação atual do Cannibal Corpse em foto promocional: cinco integrantes diante de cortinas vermelhas" loading="lazy">
+      <img src="assets/band-promo.jpg" alt="Formação atual do Cannibal Corpse em foto promocional: cinco integrantes diante de cortinas vermelhas" loading="lazy" decoding="async" width="1600" height="900">
       <figcaption>A formação atual: Mazurkiewicz, Barrett, Webster, Rutan e Fisher.</figcaption>
     </figure>
   </div>
@@ -429,14 +508,21 @@ footer ul a:hover{color:var(--blood2)}
     <p>De 1990 a 2023, todos pela Metal Blade, com artes de Vincent Locke. <strong>Toque em uma capa</strong> e a página desce para a tracklist do álbum — aperte o play vermelho e a faixa toca no player do topo, que continua tocando enquanto você navega pelo site.</p>
   </div>
   <div class="filters reveal" role="group" aria-label="Filtrar por era">
-    <button class="on" data-era="all">Todos</button>
-    <button data-era="1990">Anos 90</button>
-    <button data-era="2000">Anos 2000</button>
-    <button data-era="2010">Anos 2010</button>
-    <button data-era="2020">Anos 2020</button>
+    <button class="on" data-era="all" aria-pressed="true">Todos</button>
+    <button data-era="1990" aria-pressed="false">Anos 90</button>
+    <button data-era="2000" aria-pressed="false">Anos 2000</button>
+    <button data-era="2010" aria-pressed="false">Anos 2010</button>
+    <button data-era="2020" aria-pressed="false">Anos 2020</button>
   </div>
   <div class="disco-grid" id="discoGrid"></div>
-  <div class="tracklist" id="tracklist" aria-live="polite"></div>
+  <div class="tracklist" id="tracklist"></div>
+
+  <div class="extras reveal" id="extras">
+    <h3 class="extras-title">Demo, EPs e álbuns ao vivo</h3>
+    <p>Além dos 16 álbuns de estúdio, a discografia oficial tem <strong>1 demo, 2 EPs, 2 álbuns ao vivo e 1 vídeo ao vivo</strong> — 63 faixas listadas abaixo. Toque em “Ver tracklist” para abrir cada um. (Sem letras: os textos pertencem à banda e à editora.)</p>
+    <div class="extras-grid" id="extrasGrid"></div>
+    <p class="tour-note">A demo de 1989 voltou a circular oficialmente na caixa <em>15 Year Killing Spree</em> (2003), que celebra os 15 primeiros anos da banda. Fontes das tracklists: Metal Blade/Bandcamp oficial, Discogs e Encyclopaedia Metallum.</p>
+  </div>
 </section>
 
 <!-- FORMAÇÃO -->
@@ -510,7 +596,7 @@ footer ul a:hover{color:var(--blood2)}
 <footer>
   <div class="foot-grid">
     <div>
-      <img class="foot-logo" src="assets/logo.png" alt="Cannibal Corpse">
+      <img class="foot-logo" src="assets/logo.png" alt="Cannibal Corpse" loading="lazy" decoding="async" width="1280" height="777">
       <p>Página de fã feita em homenagem a quase quatro décadas de death metal. Não é o site oficial da banda.</p>
     </div>
     <div>
@@ -536,9 +622,13 @@ footer ul a:hover{color:var(--blood2)}
       </ul>
     </div>
   </div>
+  <div class="revert-box">
+    <p><strong>Não gostou dos ajustes?</strong> A versão anterior desta página (antes da revisão de 16/12/2026) ficou guardada e pode ser aberta a qualquer momento.</p>
+    <a href="assets/versao-anterior.html">↩ Abrir / reverter para a versão anterior</a>
+  </div>
   <div class="foot-base">
     <span>© Cannibal Corpse e Metal Blade Records — nomes, capas e vídeos pertencem aos seus respectivos detentores.</span>
-    <span>Fontes: Metal Blade Records · site oficial da banda · áudios via Internet Archive · vídeos oficiais no YouTube</span>
+    <span>Fontes: Metal Blade Records · site oficial da banda · Bandcamp oficial · áudios via Internet Archive · vídeos oficiais no YouTube</span>
   </div>
 </footer>
 
@@ -579,20 +669,41 @@ var ALBUMS=[
  {img:"assets/album-violence.jpg",title:"Violence Unimagined",year:2021,desc:"Estreia de Erik Rutan como guitarrista oficial, após produzir a banda desde 2006. Top 10 de vendas na Billboard.",track:"Faixa essencial: “Inhumane Harvest”",tracks:[["Murderous Rampage",248],["Necrogenic Resurrection",187],["Inhumane Harvest",273],["Condemnation Contagion",257],["Surround, Kill, Devour",250],["Ritual Annihilation",228],["Follow the Blood",279],["Bound and Burned",244],["Slowly Sawn",211],["Overtorture",149],["Cerements of the Flayed",248]]},
  {img:"assets/album-chaos.jpg",title:"Chaos Horrific",year:2023,desc:"O 16º álbum, nos 35 anos de banda: escrito logo após Violence Unimagined, é uma fera nova — zumbis, mutilações em massa e vingança.",track:"Faixa essencial: “Blood Blind”",tracks:[["Overlords of Violence",188],["Frenzied Feeding",213],["Summoned for Sacrifice",245],["Blood Blind",274],["Vengeful Invasion",284],["Chaos Horrific",213],["Fracture and Refracture",217],["Pitchfork Impalement",197],["Pestilential Rictus",253],["Drain You Empty",276]]}
 ];
+
+/* curiosidades/contexto por álbum (fontes: Metal Blade, Billboard via discografia, Amoeba) */
+var ALBUM_NOTES=[
+ "Gravado no Morrisound, em Tampa, com produção de Scott Burns. As cinco faixas da demo de 1989 foram regravadas aqui — e a capa de Vincent Locke inaugurou a parceria que dura até hoje.",
+ "A capa foi confiscada na Alemanha em 1994, e os três primeiros álbuns ficaram restritos por lá (venda e execução ao vivo) até 2006. É o álbum que levou o death metal explícito da banda ao limite.",
+ "“Hammer Smashed Face” levou a banda ao cinema em Ace Ventura: Um Detetive Diferente (1994). Último álbum com o guitarrista original Bob Rusay.",
+ "Estreia do guitarrista Rob Barrett e primeiro videoclipe da banda (“Staring Through the Eyes of the Dead”). Último álbum com o vocalista original Chris Barnes.",
+ "Barnes foi demitido durante as sessões (o projeto se chamava Created to Kill); George “Corpsegrinder” Fisher regravou os vocais. Foi o primeiro álbum da banda na Billboard 200, no nº 151 — e o último com Scott Burns.",
+ "Estreia do guitarrista Pat O’Brien, com produção de Jim Morris no Morrisound. Andamentos mais arrastados e uma edição com capa censurada para lojas que recusavam a arte original.",
+ "Produzido por Colin Richardson no Sonic Ranch, no Texas — a banda deixou o Morrisound. A precisão da execução virou referência do fim dos anos 90.",
+ "Gravado em grande parte ao vivo em estúdio, com Neil Kernon, para capturar a energia do palco. Estreou no nº 11 da parada Independent Albums da Billboard.",
+ "Último álbum com o co-fundador Jack Owen. A capa, mais contida que as anteriores, marcou uma fase de artes menos explícitas.",
+ "Rob Barrett voltou e Erik Rutan assumiu a produção no Mana Recording — parceria que segue até hoje. Entrou na Billboard 200 no nº 170.",
+ "Estreou no nº 66 da Billboard 200, então a melhor posição da banda, e rendeu o vídeo ao vivo Global Evisceration (2011).",
+ "Entrou no top 40 da Billboard 200 (nº 38), com cerca de 9.600 cópias na primeira semana nos EUA.",
+ "Produzido por Mark Lewis — o único álbum da era moderna sem Erik Rutan na produção. É a melhor posição da banda na Billboard 200: nº 32.",
+ "Último álbum com Pat O’Brien, após quase 25 anos. Chegou ao nº 16 na parada alemã e ao nº 95 na Billboard 200.",
+ "Estreia de Erik Rutan como guitarrista oficial. Melhor semana de vendas da carreira: nº 6 na Top Album Sales da Billboard (14 mil cópias) e nº 45 na Billboard 200.",
+ "Escrito logo após Violence Unimagined, nos 35 anos de banda. Foi nº 1 na parada britânica de rock/metal e nº 6 na Alemanha."
+];
+ALBUMS.forEach(function(a,i){a.note=ALBUM_NOTES[i]});
 var grid=$("#discoGrid");
 ALBUMS.forEach(function(a,i){
   var b=document.createElement("button");
   b.className="album"; b.type="button"; b.dataset.year=a.year; b.dataset.i=i;
   b.setAttribute("aria-label","Ver a tracklist de "+a.title+", de "+a.year);
-  b.innerHTML='<span class="cover"><img src="'+a.img+'" alt="Capa do álbum '+a.title+'" loading="lazy"><span class="yr">'+a.year+'</span></span>'+
+  b.innerHTML='<span class="cover"><img src="'+a.img+'" alt="Capa do álbum '+a.title+'" loading="lazy" decoding="async" width="600" height="600"><span class="yr">'+a.year+'</span></span>'+
     '<span class="meta" style="display:block"><h3>'+a.title+'</h3><p>'+a.desc+'</p><span class="open">Ver tracklist e ouvir ↓</span></span>';
   b.addEventListener("click",function(){selectAlbum(i,true)});
   grid.appendChild(b);
 });
 $$(".filters button").forEach(function(btn){
   btn.addEventListener("click",function(){
-    $$(".filters button").forEach(function(x){x.classList.remove("on")});
-    btn.classList.add("on");
+    $$(".filters button").forEach(function(x){x.classList.remove("on");x.setAttribute("aria-pressed","false")});
+    btn.classList.add("on");btn.setAttribute("aria-pressed","true");
     var era=btn.dataset.era;
     $$(".album",grid).forEach(function(card){
       var y=+card.dataset.year;
@@ -605,7 +716,7 @@ $$(".filters button").forEach(function(btn){
 /* ---------- player + tracklist ---------- */
 var audio=$("#audio"),playerEl=$("#player");
 var cur={album:2,track:0}; /* Tomb of the Mutilated — Hammer Smashed Face */
-var selectedAlbum=2,seeking=false,wantPlay=false;
+var selectedAlbum=2,seeking=false,wantPlay=false,retryCount=0,retrying=false,warmCache={},warmOrder=[];
 
 function fmt(sec){
   if(!isFinite(sec)||sec<0)sec=0;
@@ -628,6 +739,41 @@ function trackURL(ai,ti){
   return "https://archive.org/download/sannibal_corpse_full_discography/"+
     encPath("08. Cannibal Corpse/["+a.year+"] "+a.title+"/"+nn+". Cannibal Corpse - "+trackFileTitle(t)+".mp3");
 }
+
+function setLoading(on,msg){
+  playerEl.classList.toggle("loading",!!on);
+  if(on&&msg){var el=$("#playerAlbum");el.textContent=msg;el.classList.add("player-status")}
+}
+function announce(msg){var l=$("#playerLive");if(l)l.textContent=msg}
+/* aquece o áudio (Archive.org pode demorar no 1º toque) sem tocar */
+function warmTrack(ai,ti){
+  try{
+    var url=trackURL(ai,ti);
+    if(warmCache[url])return;
+    var a=new Audio();a.preload="auto";a.src=url;
+    warmCache[url]=a;warmOrder.push(url);
+    if(warmOrder.length>6){var old=warmOrder.shift();try{warmCache[old].src=""}catch(e){}delete warmCache[old]}
+  }catch(e){}
+}
+function nextIndex(ai,ti){ti++;if(ti>=ALBUMS[ai].tracks.length){ai=(ai+1)%ALBUMS.length;ti=0}return[ai,ti]}
+function warmNext(){var n=nextIndex(cur.album,cur.track);warmTrack(n[0],n[1])}
+function handleLoadFailure(){
+  if(!wantPlay||retrying)return;
+  if(retryCount<1){
+    retryCount++;retrying=true;
+    setLoading(true,"Conexão lenta — tentando de novo…");
+    var ai=cur.album,ti=cur.track;
+    setTimeout(function(){
+      retrying=false;
+      if(cur.album!==ai||cur.track!==ti||!wantPlay)return;
+      audio.load();
+      var pr=audio.play();
+      if(pr&&pr.catch)pr.catch(function(){handleLoadFailure()});
+    },900);
+  }else{
+    setLoading(false);showPlayerError();
+  }
+}
 function updatePlayingUI(){
   var playing=!audio.paused&&!audio.ended;
   playerEl.classList.toggle("playing",playing);
@@ -645,10 +791,11 @@ function updatePlayingUI(){
   });
 }
 function loadTrack(ai,ti,autoplay){
-  cur={album:ai,track:ti};
+  cur={album:ai,track:ti};retryCount=0;retrying=false;
   var a=ALBUMS[ai],t=a.tracks[ti];
   audio.src=trackURL(ai,ti);
   $("#playerCover").src=a.img;
+  $("#playerCover").alt="Capa do álbum "+a.title;
   $("#playerTitle").textContent=t[0];
   $("#playerAlbum").textContent=a.title+" · "+a.year;
   $("#playerAlbum").classList.remove("player-status");
@@ -665,20 +812,23 @@ function loadTrack(ai,ti,autoplay){
   updatePlayingUI();
   wantPlay=!!autoplay;
   if(autoplay){
+    setLoading(true,"Carregando…");
+    announce("Carregando "+t[0]+", de "+a.title);
     var p=audio.play();
-    if(p&&p.catch)p.catch(function(){showPlayerError()});
-  }
+    if(p&&p.catch)p.catch(function(){handleLoadFailure()});
+  }else setLoading(false);
 }
 function showPlayerError(){
   var el=$("#playerAlbum");
   el.textContent="Erro ao carregar — toque em ▶ de novo.";
   el.classList.add("player-status");
+  setLoading(false);announce("Erro ao carregar a faixa. Toque em tocar de novo.");
   updatePlayingUI();
 }
 function toggleTrack(ai,ti){
   if(cur.album===ai&&cur.track===ti&&audio.src){
-    if(audio.paused){wantPlay=true;var p=audio.play();if(p&&p.catch)p.catch(showPlayerError)}
-    else{wantPlay=false;audio.pause()}
+    if(audio.paused){wantPlay=true;retryCount=0;setLoading(true,"Carregando…");var p=audio.play();if(p&&p.catch)p.catch(function(){handleLoadFailure()})}
+    else{wantPlay=false;setLoading(false);audio.pause()}
   }else loadTrack(ai,ti,true);
 }
 function stepTrack(dir,autoplay){
@@ -703,9 +853,10 @@ function selectAlbum(i,scroll){
       '<span class="t-dur">'+fmt(t[1])+'</span></li>';
   }).join("");
   $("#tracklist").innerHTML=
-    '<div class="tl-head"><img src="'+a.img+'" alt="Capa do álbum '+a.title+'">'+
+    '<div class="tl-head"><img src="'+a.img+'" alt="Capa do álbum '+a.title+'" width="600" height="600" decoding="async">'+
     '<div class="tl-txt"><span class="yr">'+a.year+' · METAL BLADE RECORDS</span>'+
     '<h3>'+a.title+'</h3><p>'+a.desc+'</p>'+
+    (a.note?'<div class="tl-note"><b>Contexto</b>'+a.note+'</div>':"")+
     '<span class="tl-count">'+a.tracks.length+' faixas · '+a.track+'</span></div>'+
     '<button class="btn btn-blood tl-play-all" type="button" id="playAlbumBtn">▶ Tocar o álbum</button></div>'+
     '<ol class="tl-list">'+rows+'</ol>';
@@ -725,14 +876,20 @@ $("#prevBtn").addEventListener("click",function(){
   else stepTrack(-1,true);
 });
 $("#heroPlay").addEventListener("click",function(){toggleTrack(2,0)});
-audio.addEventListener("play",function(){
+audio.addEventListener("playing",function(){
   var a=ALBUMS[cur.album],el=$("#playerAlbum");
   el.textContent=a.title+" · "+a.year; el.classList.remove("player-status");
+  setLoading(false);
+  announce("Tocando "+a.tracks[cur.track][0]+", de "+a.title);
   updatePlayingUI();
+  setTimeout(warmNext,1500); /* aquece a próxima faixa */
 });
-audio.addEventListener("pause",updatePlayingUI);
+audio.addEventListener("waiting",function(){if(wantPlay)setLoading(true,"Carregando…")});
+audio.addEventListener("stalled",function(){if(wantPlay)setLoading(true,"Conexão lenta — carregando…")});
+audio.addEventListener("canplay",function(){if(!audio.paused)setLoading(false)});
+audio.addEventListener("pause",function(){setLoading(false);updatePlayingUI()});
 audio.addEventListener("ended",function(){stepTrack(1,true)});
-audio.addEventListener("error",function(){if(audio.src&&wantPlay)showPlayerError()});
+audio.addEventListener("error",function(){if(audio.src&&wantPlay)handleLoadFailure()});
 audio.addEventListener("loadedmetadata",function(){
   if(isFinite(audio.duration))$("#timeDur").textContent=fmt(audio.duration);
 });
@@ -764,8 +921,39 @@ if("mediaSession" in navigator){
     navigator.mediaSession.setActionHandler("previoustrack",function(){stepTrack(-1,true)});
   }catch(e){}
 }
+
+/* preload ao passar o mouse / focar / tocar no botão da faixa */
+function preloadFromEvent(e){
+  var btn=e.target.closest?e.target.closest(".t-play,.track[data-album]"):null;
+  if(btn){warmTrack(+btn.dataset.album,+btn.dataset.track);return}
+  if(e.target.closest&&e.target.closest("#heroPlay")){warmTrack(2,0);return}
+  if(e.target.closest&&e.target.closest("#playAlbumBtn")){warmTrack(selectedAlbum,0);return}
+  if(e.target.closest&&e.target.closest("#nextBtn")){warmNext();return}
+  if(e.target.closest&&e.target.closest("#playBtn")){warmTrack(cur.album,cur.track)}
+}
+document.addEventListener("pointerover",preloadFromEvent,{passive:true});
+document.addEventListener("focusin",preloadFromEvent);
+document.addEventListener("touchstart",preloadFromEvent,{passive:true});
 loadTrack(cur.album,cur.track,false);
 selectAlbum(selectedAlbum,false);
+
+/* ---------- demo, EPs e ao vivo ---------- */
+var EXTRAS=[
+ {kind:"Demo",title:"Cannibal Corpse",year:1989,desc:"A primeira e única demo, lançada em fita cassete em 2 de maio de 1989: só 200 cópias (100 com capa branca, 100 vermelha). Todas as faixas foram regravadas em Eaten Back to Life.",tracks:["A Skull Full of Maggots","The Undead Will Feast","Scattered Remains, Splattered Brains","Put Them to Death","Bloody Chunks"]},
+ {kind:"EP",title:"Hammer Smashed Face",year:1993,desc:"Primeiro EP, lançado em 23 de março de 1993. Junta o hino de Tomb of the Mutilated a covers de Possessed e Black Sabbath e a duas faixas dos álbuns anteriores.",tracks:["Hammer Smashed Face","The Exorcist (cover do Possessed)","Zero the Hero (cover do Black Sabbath)","Meat Hook Sodomy","Shredded Humans"]},
+ {kind:"Ao vivo",title:"Live Cannibalism",year:2000,desc:"Primeiro álbum ao vivo, gravado em 15 e 16 de fevereiro de 2000, em Indianápolis e Milwaukee, na turnê Death Metal Massacre — sem overdubs.",tracks:["Staring Through the Eyes of the Dead","Blowtorch Slaughter","Stripped, Raped and Strangled","I Cum Blood","Covered with Sores","Fucked with a Knife","Unleashing the Bloodthirsty","Dead Human Collection","Gallery of Suicide","Meat Hook Sodomy","Perverse Suffering","The Spine Splitter","Gutted","I Will Kill You","Devoured by Vermin","Disposal of the Body","A Skull Full of Maggots","Hammer Smashed Face"]},
+ {kind:"EP",title:"Worm Infested",year:2003,desc:"EP de raridades lançado em 1º de julho de 2003: sobras das sessões de Gore Obsessed e covers de Accept, Possessed e Metallica.",tracks:["Systematic Elimination","Worm Infested","Demon's Night (cover do Accept)","The Undead Will Feast (regravação)","Confessions (cover do Possessed)","No Remorse (cover do Metallica)"]},
+ {kind:"Vídeo ao vivo",title:"Global Evisceration",year:2011,desc:"Vídeo ao vivo (DVD/Blu-ray, com o áudio também lançado) de dois shows de maio de 2010: Gothic Theatre, em Englewood (Colorado), e Sunshine Theater, em Albuquerque (Novo México).",tracks:["Evisceration Plague","Scattered Remains, Splattered Brains","Make Them Suffer","Death Walking Terror","Devoured by Vermin","Priests of Sodom","Scalding Hail","I Will Kill You","Staring Through the Eyes of the Dead","Hammer Smashed Face","Stripped, Raped, and Strangled","The Cryptic Stench","Disfigured","Pit of Zombies","Pounded into Dust","A Skull Full of Maggots","The Wretched Spawn"]},
+ {kind:"Ao vivo",title:"Torturing and Eviscerating Live",year:2013,desc:"Álbum ao vivo digital, lançado em 16 de abril de 2013, gravado na Flórida em maio de 2010, durante a turnê de Evisceration Plague.",tracks:["A Skull Full of Maggots","Gutted","I Cum Blood","Staring Through the Eyes of the Dead","Devoured by Vermin","I Will Kill You","Pounded into Dust","Pit of Zombies","The Wretched Spawn","Make Them Suffer","Evisceration Plague","Scourge of Iron"]}
+];
+$("#extrasGrid").innerHTML=EXTRAS.map(function(e){
+  return '<article class="extra-card"><span class="kind">'+e.kind+'</span>'+
+    '<h4>'+e.title+' <span>· '+e.year+'</span></h4><p>'+e.desc+'</p>'+
+    '<details><summary>Ver tracklist ('+e.tracks.length+' faixas)</summary><ol>'+
+    e.tracks.map(function(t){return '<li>'+t+'</li>'}).join("")+
+    '</ol></details></article>';
+}).join("");
+
 
 /* ---------- formação ---------- */
 var MEMBERS=[
@@ -776,7 +964,7 @@ var MEMBERS=[
  {img:"assets/member-rutan.jpg",name:"Erik Rutan",role:"Guitarra",period:"2020 — presente",bio:"Produziu seis álbuns da banda desde Kill antes de virar membro oficial em 2020. Também lidera o Hate Eternal."}
 ];
 $("#members").innerHTML=MEMBERS.map(function(m){
-  return '<article class="member reveal"><img src="'+m.img+'" alt="Foto de '+m.name+' ao vivo" loading="lazy">'+
+  return '<article class="member reveal"><img src="'+m.img+'" alt="Foto de '+m.name+' ao vivo" loading="lazy" decoding="async" width="600" height="680">'+
     '<div class="m-body"><span class="role">'+m.role+'</span><h3>'+m.name+'</h3>'+
     '<span class="period">'+m.period+'</span><p>'+m.bio+'</p></div></article>';
 }).join("");
@@ -800,17 +988,23 @@ var VIDEOS=[
 $("#videosGrid").innerHTML=VIDEOS.map(function(v){
   return '<article class="video-card reveal"><div class="video-frame">'+
     '<button class="video-thumb" type="button" data-video="'+v.id+'" data-title="'+v.title+'" aria-label="Assistir ao clipe oficial de '+v.title+'">'+
-    '<img src="'+v.thumb+'" alt="Arte do clipe '+v.title+'" loading="lazy">'+
+    '<img src="'+v.thumb+'" alt="Arte do clipe '+v.title+'" loading="lazy" decoding="async" width="800" height="450">'+
     '<span class="play"><i>▶</i></span></button></div>'+
     '<div class="video-meta"><h3>'+v.title+'</h3><p>'+v.desc+'</p></div></article>';
 }).join("");
-$$(".video-thumb").forEach(function(btn){
+function bindVideoThumb(btn){
   btn.addEventListener("click",function(){
     if(!audio.paused)audio.pause();
+    /* só um clipe por vez: restaura a miniatura dos demais */
+    $$(".video-frame").forEach(function(f){
+      if(f!==btn.parentNode&&f.dataset.thumb){f.innerHTML=f.dataset.thumb;bindVideoThumb($(".video-thumb",f))}
+    });
     var frame=btn.parentNode;
-    frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+btn.dataset.video+'?autoplay=1&rel=0" title="Cannibal Corpse — '+btn.dataset.title+' (clipe oficial)" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+    if(!frame.dataset.thumb)frame.dataset.thumb=frame.innerHTML;
+    frame.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+btn.dataset.video+'?autoplay=1&rel=0" title="Cannibal Corpse — '+btn.dataset.title+' (clipe oficial)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
   });
-});
+}
+$$(".video-thumb").forEach(bindVideoThumb);
 
 /* ---------- faixas essenciais ---------- */
 var TRACKS=[
@@ -869,7 +1063,7 @@ var GALLERY=[
 ];
 $("#gallery").innerHTML=GALLERY.map(function(g,i){
   return '<button class="g-item'+(g.tall?" tall":"")+'" type="button" data-i="'+i+'" aria-label="Ampliar foto: '+g.cap+'">'+
-    '<img src="'+g.img+'" alt="'+g.cap+'" loading="lazy"></button>';
+    '<img src="'+g.img+'" alt="'+g.cap+'" loading="lazy" decoding="async" width="800" height="600"></button>';
 }).join("");
 var lightbox=$("#lightbox");
 $$(".g-item").forEach(function(btn){
@@ -882,6 +1076,26 @@ $$(".g-item").forEach(function(btn){
 });
 $("#lightboxClose").addEventListener("click",function(){lightbox.close()});
 lightbox.addEventListener("click",function(e){if(e.target===lightbox)lightbox.close()});
+
+
+/* ---------- navegação: seção atual ---------- */
+if("IntersectionObserver" in window){
+  var navLinks=$$("nav .links a[href^='#']");
+  var secObs=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          var on=a.getAttribute("href")==="#"+en.target.id;
+          a.classList.toggle("active",on);
+          if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current");
+        });
+      }
+    });
+  },{rootMargin:"-30% 0px -60% 0px"});
+  ["sobre","discografia","formacao","videos","shows","galeria"].forEach(function(id){
+    var el=document.getElementById(id); if(el)secObs.observe(el);
+  });
+}
 
 /* ---------- reveal on scroll ---------- */
 if("IntersectionObserver" in window){
